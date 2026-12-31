@@ -98,7 +98,7 @@ According to [automated analysis](./scripts/analyze.rb), as of this writing abou
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 26 LTS (26.15.1 or later)
 - Yarn package manager
 
 ### Installation

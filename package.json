@@ -53,5 +53,8 @@
     "typescript-eslint": "^8.30.1",
     "vite": "^6.3.5"
   },
+  "engines": {
+    "node": ">=26.15.1"
+  },
   "packageManager": "yarn@1.22.22+sha1.ac34549e6aa8e7ead463a7407e1c7390f61a6610"
 }
