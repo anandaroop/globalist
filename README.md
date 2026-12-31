@@ -7,7 +7,6 @@ This single-purpose cartographic tool — available at [https://anandaroop.g
 <img width="1646" alt="dark" src="https://github.com/user-attachments/assets/32fa1b38-78c3-4794-aa74-8b35384bb6ac" />
 -->
 
-
 It was born from my own need to have access to customizable vector globe artwork, for use in locator maps and insets that I create in the course of my [cartography projects](https://www.anandarooproy.com), such as the globe at the top right of this map:
 
 <img width="25%" alt="example" src="https://github.com/user-attachments/assets/fa74b010-ae93-4fec-bee6-f390dd74f9f9" style="margin: auto;" />
@@ -19,6 +18,72 @@ Generating those globes was a somewhat fiddly and time-consuming process, thus m
 Notably, this was also an experiment in **vibe coding** with Claude Code, primarily using Claude 4 Sonnet, with a few assists by Claude 4 Opus. (And one gnarly Typescript fix via GPT 4.1)
 
 According to [automated analysis](./scripts/analyze.rb), as of this writing about 79% of the line changes in this project were created by AI, and 21% by me.
+
+> [!NOTE]
+>
+> About 18 months later, inspired by [this observation](https://epoch.ai/data-insights/laptop-open-models-eci-gap), I've returned to this to see what a variety of open/local models could do as a one-shot given the following prompt.
+>
+> <details>
+>
+> <summary>Prompt</summary>
+>
+> > # Goal
+> >
+> > I want a single page html app that shows a globe view of earth with country borders, and allows you to download the current view as an SVG.
+> >
+> > ## Functional requirements
+> >
+> > ### Features
+> >
+> > - Land and admin0 borders only
+> > - No graticule, equator, tropics or anything else
+> >
+> > ### Settings
+> >
+> > The user should be able to control these settings via sliders and/or direct manipulation via dragging the globe:
+> >
+> > - lat/lon that is currently centered in the view
+> >
+> > The user should be able to control these settings via sliders only:
+> >
+> > - “roll” about an axis perpendicular to the screen
+> > - zoom level, within reason
+> >
+> > Once the user has tweaked the settings to their liking they should be able to click the Download button to receive a .svg file representing the current view.
+> >
+> > ## Design
+> >
+> > ### Layout
+> >
+> > Two panels, side by side. Globe on the left, settings and download button on the right.
+> >
+> > ### Colors
+> >
+> > Subtle monochromatic palette, that follows user preferences for dark/light mode
+> >
+> > ### Typography
+> >
+> > Helvetica-esque sans-serif type
+> >
+> > ### Interactivity
+> >
+> > Allow the standard modifier keys / multitouch gestures / scrollwheel gestures for zoom in / zoom out
+> >
+> > ## Deliverable
+> >
+> > - Work in the current directory, and put the finished app at `index.html` in its root
+> > - `index.html` must work when opened directly from disk, with no build step, local server or network connection. All code and map data must be included in the directory
+> > - You may search the web and download libraries and data while building
+> >
+> > ## Working style
+> >
+> > Nobody is available to answer questions. Make your own reasonable decisions, and do not stop until the app is finished.
+>
+> </details>
+
+The results are summarized [here](https://anandaroop.github.io/globalist/globe-bench/index.html):
+
+[![Globe benchmark results](./public/globe-bench/globe-bench.png)](https://anandaroop.github.io/globalist/globe-bench/index.html)
 
 ## Features
 
