@@ -80,10 +80,12 @@ According to [automated analysis](./scripts/analyze.rb), as of this writing abou
 > > Nobody is available to answer questions. Make your own reasonable decisions, and do not stop until the app is finished.
 >
 > </details>
-
-The results are summarized [here](https://anandaroop.github.io/globalist/globe-bench/index.html):
-
-[![Globe benchmark results](./public/globe-bench/globe-bench.png)](https://anandaroop.github.io/globalist/globe-bench/index.html)
+>
+> The results are summarized [here](https://anandaroop.github.io/globalist/globe-bench/index.html):
+>
+> <a href="https://anandaroop.github.io/globalist/globe-bench/index.html">
+>   <img width="50%" src="./public/globe-bench/globe-bench.png" alt="Globe benchmark results" width="100%">
+> </a>
 
 ## Features
 
